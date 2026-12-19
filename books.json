@@ -1,0 +1,7 @@
+[
+  { "title": "Your First Hardcover", "author": "Add your PDF to lib/", "file": "lib/sample-hardcover.pdf", "type": "hardcover" },
+  { "title": "Soft Cover Novel", "author": "Add your PDF to lib/", "file": "lib/sample-softcover.pdf", "type": "softcover" },
+  { "title": "Monthly Magazine", "author": "Add your PDF to lib/", "file": "lib/sample-magazine.pdf", "type": "magazine" },
+  { "title": "Daily Newspaper", "author": "Add your PDF to lib/", "file": "lib/sample-newspaper.pdf", "type": "newspaper" },
+  { "title": "An EPUB Book", "author": "Add your EPUB to lib/", "file": "lib/sample.epub", "type": "softcover" }
+]
