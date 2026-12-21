@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reader</title>
+<link rel="stylesheet" href="styles/reader.css">
+</head>
+<body>
+<header class="bar">
+  <a href="index.html" class="back">Library</a>
+  <strong id="title">Loading…</strong>
+  <div class="tools">
+    <button data-panel="thumbs">Pages</button>
+    <button data-panel="toc">Contents</button>
+    <button data-panel="search">Search</button>
+    <button data-panel="marks">Bookmarks</button>
+    <button id="mark" title="Bookmark this page">Bookmark</button>
+    <button id="play">Autoplay</button>
+    <button id="sound" aria-pressed="true">Sound on</button>
+    <button id="zoomOut">−</button><button id="zoomIn">+</button>
+    <button id="share">Share</button>
+    <button id="dl">Download</button>
+    <button id="print">Print</button>
+    <button id="theme">Theme</button>
+    <button id="full">Full screen</button>
+  </div>
+</header>
+<div class="work">
+  <aside class="panel" id="panel" hidden>
+    <div class="phead"><b id="ptitle"></b><button id="pclose" aria-label="Close panel">Close</button></div>
+    <form id="sform" hidden><input id="q" type="search" placeholder="Search in book"><button>Find</button></form>
+    <div id="plist"></div>
+  </aside>
+  <main class="stage" id="stage">
+    <div class="status" id="status">Opening book…</div>
+    <div class="book" id="book"></div>
+    <div class="epub" id="epub" hidden></div>
+  </main>
+</div>
+<footer class="nav">
+  <button id="first">First</button><button id="prev">Previous</button>
+  <input id="range" type="range" min="1" max="1" value="1" aria-label="Page">
+  <span><input id="pageNo" type="number" min="1" value="1"> / <b id="total">1</b></span>
+  <button id="next">Next</button><button id="last">Last</button>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/epub.js/0.3.93/epub.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/reader.js"></script>
+<script src="js/extras.js"></script>
+</body>
+</html>
